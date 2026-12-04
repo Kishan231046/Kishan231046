@@ -8,7 +8,7 @@
 ---
 
 ### 👨‍💻 About Me
-Hi! I'm a Cybersecurity Enthusiast and Developer passionate about securing digital systems, exploring vulnerabilities, and building practical security solutions.
+Hi! I'm a Cybersecurity and Developer passionate about securing digital systems, exploring vulnerabilities, and building practical security solutions.
 
 - 🛡️ Exploring **Cybersecurity, Ethical Hacking, and Web Application Security**
 - 🔍 Learning **Penetration Testing, Vulnerability Assessment, and Network Reconnaissance**
