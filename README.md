@@ -1,5 +1,5 @@
 <h1 align="center">Hey 👋, I'm KISHAN KUMAR</h1>
-<h3 align="center">Ethical Hacker • Cybersecurity Enthusiast • Python & Web Developer</h3>
+<h3 align="center">Ethical Hacker • Cybersecurity Learner • Python & Web Developer</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Kishan231046&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
@@ -40,12 +40,12 @@ I am a computer science student currently learning **Cybersecurity & Ethical Hac
 
 ---
 
-### 🛠️ Languages, Frameworks & Dev Tools
+### 🛠️ Languages & Dev Tools
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,cpp,java,html,css,js,linux,bash,kali,git,github,vscode" alt="Tech Stack" />
 </p>
 
-### 🔐 Cybersecurity & Recon Arsenal
+### 🔐 Security Tools I'm Exploring
 <p align="left">
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
