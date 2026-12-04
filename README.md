@@ -1,5 +1,5 @@
 <h1 align="center">Hey 👋, I'm KISHAN KUMAR</h1>
-<h3 align="center">Cybersecurity Enthusiast • Ethical Hacker • Python & Web Developer</h3>
+<h3 align="center">Ethical Hacker • Cybersecurity Enthusiast • Python & Web Developer</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Kishan231046&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
@@ -10,7 +10,7 @@
 ### 👨‍💻 About Me
 I am a cybersecurity student and developer passionate about ethical hacking, network security, and building practical security tools.
 
-- 🔭 Currently working on **EvilTwin & QuishHunter** (QR-Code & Phishing Security Analyzer)
+- 🌱 Currently learning **Ethical Hacking, Network Security, and Vulnerability Assessment**
 - 🛡️ Practicing penetration testing, network reconnaissance, and threat detection
 - 💻 Building interactive security applications using **Python & Streamlit**
 - 🧠 Solving algorithmic problems on **LeetCode** and exploring **Theory of Computation**
