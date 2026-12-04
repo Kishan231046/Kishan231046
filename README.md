@@ -8,15 +8,14 @@
 ---
 
 ### 👨‍💻 About Me
-Hi! I'm a Cybersecurity and Developer passionate about securing digital systems, exploring vulnerabilities, and building practical security solutions.
+I am a computer science student currently learning **Cybersecurity & Ethical Hacking**, focused on understanding how systems work and how to secure them through hands-on projects.
 
-- 🛡️ Exploring **Cybersecurity, Ethical Hacking, and Web Application Security**
-- 🔍 Learning **Penetration Testing, Vulnerability Assessment, and Network Reconnaissance**
-- 🌐 Building a strong foundation in **Computer Networks, Linux, and System Security**
-- 💻 Developing practical security tools and interactive applications using **Python and Streamlit**
-- 🧠 Strengthening problem-solving skills through **Data Structures & Algorithms and LeetCode**
-- 🚀 Exploring **Bug Bounty Hunting, Threat Detection, and Security Research**
-- 🤝 Open to collaborating on **Cybersecurity Projects, Open Source Contributions, and CTF Challenges**
+- 🌱 Currently learning **Ethical Hacking, Network Security, and Vulnerability Assessment**
+- 🔭 Building beginner-friendly security projects like **EvilTwin & QuishHunter** (QR-Code & Phishing Security Analyzer)
+- 🛠️ Exploring security tools like **Kali Linux, Nmap, Wireshark, and Burp Suite**
+- 💻 Writing scripts and web apps using **Python, C++, Java, and Streamlit**
+- 🧠 Practicing problem-solving on **LeetCode**
+- 🤝 Looking to connect with fellow learners and mentors in the cybersecurity community
 
 ---
 
