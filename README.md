@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Kishan Kumar Banner" width="100%" height="110" />
+  <img src="./banner.png" alt="Kishan Kumar Banner" width="100%" height="125" />
 </p>
 
 <h1 align="center">Hey 👋, I'm KISHAN KUMAR</h1>
