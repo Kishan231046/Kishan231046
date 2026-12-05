@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" alt="Kishan Kumar Banner" width="100%" />
+</p>
+
 <h1 align="center">Hey 👋, I'm KISHAN KUMAR</h1>
 
 <p align="center">
@@ -75,4 +79,15 @@ I am a computer science student currently learning **Cybersecurity & Ethical Hac
   <img src="https://github-readme-stats.vercel.app/api?username=Kishan231046&show_icons=true&theme=tokyonight&hide_border=true" alt="Kishan's GitHub Stats" />
   <br/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kishan231046&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+---
+
+### 🐍 Contribution Snake
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kishan231046/Kishan231046/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kishan231046/Kishan231046/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Kishan231046/Kishan231046/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </p>
